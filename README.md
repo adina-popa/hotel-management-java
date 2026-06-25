@@ -1,5 +1,4 @@
 # hotel-management-java
-Proyecto Intermodular (DAM) desarrollado en Java y MySQL para la gestión integral de un hotel.
 Está enfocado en la automatización y administración de reservas, huéspedes y habitaciones para un complejo hotelero.
 
 ## Tecnologías utilizadas
